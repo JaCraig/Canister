@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [versionize](https://github.com/versionize/versionize) for commit guidelines.
 
+<a name="7.0.1"></a>
+## [7.0.1](https://www.github.com/JaCraig/Canister/releases/tag/v7.0.1) (2026-12-04)
+
+### Bug Fixes
+
+* Bump the dependencies group with 1 update ([fce3a25](https://www.github.com/JaCraig/Canister/commit/fce3a25b17f951d639aad2c24ccee9f45c18f34c))
+
+### Other
+
+* Merge pull request #242 from JaCraig/dependabot/nuget/dot-config/dependencies-e4a59442af ([63afeb7](https://www.github.com/JaCraig/Canister/commit/63afeb738446ca731078fda86060a7a5ee44036a))
+* Change Dependabot workflow trigger to pull_request ([1cbfef1](https://www.github.com/JaCraig/Canister/commit/1cbfef1417af7149357942d2da4dd6f3362fecd5))
+
 <a name="7.0.0"></a>
 ## [7.0.0](https://www.github.com/JaCraig/Canister/releases/tag/v7.0.0) (2026-11-12)
 
