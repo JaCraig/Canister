@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -89,7 +95,8 @@
 
 
   <h1 id="Canister_Interfaces_ICanisterConfiguration" data-uid="Canister.Interfaces.ICanisterConfiguration" class="text-break">
-Interface ICanisterConfiguration  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/Canister/blob/master/Canister.IoC/Interfaces/ICanisterConfiguration.cs/#L11"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Interface ICanisterConfiguration</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/Canister/blob/master/Canister.IoC/Interfaces/ICanisterConfiguration.cs/#L11"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -122,11 +129,11 @@ dependency injection and service registration.</p>
 </h2>
 
 
-  <a id="Canister_Interfaces_ICanisterConfiguration_AddAssembly_" data-uid="Canister.Interfaces.ICanisterConfiguration.AddAssembly*"></a>
+  <a id="Canister_Interfaces_ICanisterConfiguration_AddAssembly_" data-uid="Canister.Interfaces.ICanisterConfiguration.AddAssembly*" data-overload></a>
 
   <h3 id="Canister_Interfaces_ICanisterConfiguration_AddAssembly_System_Collections_Generic_IEnumerable_System_Reflection_Assembly__" data-uid="Canister.Interfaces.ICanisterConfiguration.AddAssembly(System.Collections.Generic.IEnumerable{System.Reflection.Assembly})">
-  AddAssembly(IEnumerable&lt;Assembly?&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/Canister/blob/master/Canister.IoC/Interfaces/ICanisterConfiguration.cs/#L27"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">AddAssembly(IEnumerable&lt;Assembly?&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/Canister/blob/master/Canister.IoC/Interfaces/ICanisterConfiguration.cs/#L27"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Adds a collection of assemblies to the Canister configuration for scanning and registration.</p>
@@ -161,11 +168,11 @@ dependency injection and service registration.</p>
 
 
 
-  <a id="Canister_Interfaces_ICanisterConfiguration_AddAssembly_" data-uid="Canister.Interfaces.ICanisterConfiguration.AddAssembly*"></a>
+  <a id="Canister_Interfaces_ICanisterConfiguration_AddAssembly_" data-uid="Canister.Interfaces.ICanisterConfiguration.AddAssembly*" data-overload></a>
 
   <h3 id="Canister_Interfaces_ICanisterConfiguration_AddAssembly_System_Reflection_Assembly___" data-uid="Canister.Interfaces.ICanisterConfiguration.AddAssembly(System.Reflection.Assembly[])">
-  AddAssembly(params Assembly?[]?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/Canister/blob/master/Canister.IoC/Interfaces/ICanisterConfiguration.cs/#L18"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">AddAssembly(params Assembly?[]?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/Canister/blob/master/Canister.IoC/Interfaces/ICanisterConfiguration.cs/#L18"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Adds one or more assemblies to the Canister configuration for scanning and registration.</p>
@@ -200,11 +207,11 @@ dependency injection and service registration.</p>
 
 
 
-  <a id="Canister_Interfaces_ICanisterConfiguration_AddDefaultAssemblies_" data-uid="Canister.Interfaces.ICanisterConfiguration.AddDefaultAssemblies*"></a>
+  <a id="Canister_Interfaces_ICanisterConfiguration_AddDefaultAssemblies_" data-uid="Canister.Interfaces.ICanisterConfiguration.AddDefaultAssemblies*" data-overload></a>
 
   <h3 id="Canister_Interfaces_ICanisterConfiguration_AddDefaultAssemblies" data-uid="Canister.Interfaces.ICanisterConfiguration.AddDefaultAssemblies">
-  AddDefaultAssemblies()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/Canister/blob/master/Canister.IoC/Interfaces/ICanisterConfiguration.cs/#L34"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">AddDefaultAssemblies()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/Canister/blob/master/Canister.IoC/Interfaces/ICanisterConfiguration.cs/#L34"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Adds the default assemblies, typically including the entry assembly and its referenced
@@ -234,11 +241,11 @@ assemblies, to the Canister configuration for scanning and registration.</p>
 
 
 
-  <a id="Canister_Interfaces_ICanisterConfiguration_UseLogger_" data-uid="Canister.Interfaces.ICanisterConfiguration.UseLogger*"></a>
+  <a id="Canister_Interfaces_ICanisterConfiguration_UseLogger_" data-uid="Canister.Interfaces.ICanisterConfiguration.UseLogger*" data-overload></a>
 
   <h3 id="Canister_Interfaces_ICanisterConfiguration_UseLogger_Microsoft_Extensions_Logging_ILogger_Microsoft_Extensions_Logging_LogLevel_" data-uid="Canister.Interfaces.ICanisterConfiguration.UseLogger(Microsoft.Extensions.Logging.ILogger,Microsoft.Extensions.Logging.LogLevel)">
-  UseLogger(ILogger?, LogLevel)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/Canister/blob/master/Canister.IoC/Interfaces/ICanisterConfiguration.cs/#L42"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">UseLogger(ILogger?, LogLevel)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/Canister/blob/master/Canister.IoC/Interfaces/ICanisterConfiguration.cs/#L42"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Sets the logger and log level for diagnostics and logging in a fluent manner.</p>
